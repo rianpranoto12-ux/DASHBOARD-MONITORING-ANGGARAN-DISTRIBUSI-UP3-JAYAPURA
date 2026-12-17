@@ -1,0 +1,12 @@
+LULUS: Register Tagihan 67 baris, total Rp17.920.241.747.
+LULUS: Monitoring Pekerjaan 84 baris, nilai kontrak Rp22.832.371.665.
+LULUS: 4 menu setiap modul, zoom, unduh template.
+LULUS: XLSX/CSV upload, pratinjau, penerapan, edit dan penyimpanan.
+LULUS: Ekspor CSV/JSON, format sumber kembali terbaca.
+LULUS: Link manual, pratinjau tidak menyimpan sebelum diterapkan.
+LULUS: Sumber invalid tidak menimpa data lama.
+LULUS: Skrip inline valid, logo/data/template tertanam.
+LULUS: Tidak ada timer pembaruan otomatis atau script/frame eksternal yang wajib dimuat.
+LULUS: Checksum salinan template dan data cocok dengan versi tertanam.
+BATAS: Pengujian menggunakan simulasi DOM, bukan seluruh UI pada setiap browser.
+BATAS: Browser jarak jauh tidak dapat membuka server pratinjau lokal.

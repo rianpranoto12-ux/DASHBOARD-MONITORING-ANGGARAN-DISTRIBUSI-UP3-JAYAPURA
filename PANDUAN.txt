@@ -1,0 +1,13 @@
+DASHBOARD ANGGARAN DISTRIBUSI UP3 JAYAPURA — SATU FILE HTML
+
+Buka Dashboard_Anggaran_Distribusi_UP3_Jayapura.html di Chrome/Edge terbaru. Kode, logo, data awal 67 tagihan dan 84 pekerjaan, serta template sudah tertanam. HTML dapat digunakan tanpa folder JavaScript/asset terpisah, termasuk untuk diunggah ke GitHub Pages (ubah nama menjadi index.html).
+
+Menu Register Tagihan dan Monitoring Pekerjaan AO/AI tetap terpisah. Template & data sumber dapat diunduh dari menu dashboard. Salinan template dan data awal juga disertakan terpisah di paket ini.
+
+Perubahan disimpan di browser yang sama, bukan server bersama. Jika penyimpanan browser diblokir, dashboard menampilkan peringatan dan memakai memori sesi. Ekspor Cadangkan JSON untuk setiap modul sebelum menutup atau berpindah perangkat. Menghapus data browser dapat menghapus perubahan. Data tersimpan versi aplikasi sebelumnya tidak otomatis dipindahkan; gunakan ekspor/impor JSON sesuai modul.
+
+Update manual: pilih modul, Upload data, atau Atur link spreadsheet lalu Ambil data & pratinjau dan Terapkan. Tidak ada pembaruan otomatis. Update link memerlukan internet, sumber tanpa login dan izin CORS. Bila link diblokir browser, unduh CSV/XLSX dari sumber lalu gunakan Upload data. Penggunaan offline mendukung data tertanam, unggah lokal, edit dan ekspor; tidak mengambil data internet.
+
+Format register: 23 kolom dan ID Submission Number. Format pekerjaan: 44 kolom dan ID nomor kontrak. Jangan mencampur atau menjumlahkan kedua sumber karena pekerjaan/tagihan dapat terkait. Waktu rekap belum ditentukan pada sumber; atur melalui menu waktu laporan.
+
+Isi template kosong terlebih dahulu. Tab CONTOH pada template register hanya data fiktif, bukan data realisasi. Data Register Tagihan 67 XLSX adalah file pengguna terbaru. Data awal tagihan Rp17.920.241.747; 84 pekerjaan memiliki nilai kontrak Rp22.832.371.665. Nilai kosong tetap ditandai —. Tidak ada pagu dalam sumber sehingga rasio dashboard bukan penyerapan terhadap pagu.
