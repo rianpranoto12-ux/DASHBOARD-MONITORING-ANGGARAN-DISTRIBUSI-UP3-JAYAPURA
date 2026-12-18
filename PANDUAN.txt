@@ -1,13 +1,15 @@
-DASHBOARD ANGGARAN DISTRIBUSI UP3 JAYAPURA — SATU FILE HTML
+DASHBOARD MONITORING ANGGARAN — KHUSUS PEKERJAAN UP3 JAYAPURA
 
-Buka Dashboard_Anggaran_Distribusi_UP3_Jayapura.html di Chrome/Edge terbaru. Kode, logo, data awal 67 tagihan dan 84 pekerjaan, serta template sudah tertanam. HTML dapat digunakan tanpa folder JavaScript/asset terpisah, termasuk untuk diunggah ke GitHub Pages (ubah nama menjadi index.html).
+Ganti index.html pada root repository GitHub dengan file pada ZIP ini. Tunggu deploy selesai lalu Ctrl+Shift+R.
 
-Menu Register Tagihan dan Monitoring Pekerjaan AO/AI tetap terpisah. Template & data sumber dapat diunduh dari menu dashboard. Salinan template dan data awal juga disertakan terpisah di paket ini.
+Monitoring Pekerjaan kini memuat hanya unit UP3 JAYAPURA: AI MURNI 2026 sebanyak 73 rincian, AI LANJUTAN 2026 sebanyak 74 rincian, AO MURNI 2026 sebanyak 152 rincian. Total 299 rincian, bukan jumlah kontrak unik. Data unit lain telah dikeluarkan dari rincian dan tampilan sheet lengkap. Angka rekap sumber gabungan unit dikosongkan. KPI dihitung dari baris Jayapura yang ditampilkan.
 
-Perubahan disimpan di browser yang sama, bukan server bersama. Jika penyimpanan browser diblokir, dashboard menampilkan peringatan dan memakai memori sesi. Ekspor Cadangkan JSON untuk setiap modul sebelum menutup atau berpindah perangkat. Menghapus data browser dapat menghapus perubahan. Data tersimpan versi aplikasi sebelumnya tidak otomatis dipindahkan; gunakan ekspor/impor JSON sesuai modul.
+Register Tagihan dan fiturnya tetap dipertahankan. Monitoring Pekerjaan versi ini menggunakan ruang simpan browser baru agar data 1.861 baris versi lama tidak tampil kembali. Cadangan browser lama tidak dihapus. Setelah deploy, data awal otomatis 299 baris; pembaruan manual pada versi ini tersimpan di browser seperti sebelumnya.
 
-Update manual: pilih modul, Upload data, atau Atur link spreadsheet lalu Ambil data & pratinjau dan Terapkan. Tidak ada pembaruan otomatis. Update link memerlukan internet, sumber tanpa login dan izin CORS. Bila link diblokir browser, unduh CSV/XLSX dari sumber lalu gunakan Upload data. Penggunaan offline mendukung data tertanam, unggah lokal, edit dan ekspor; tidak mengambil data internet.
+Template_Update_Pekerjaan_UP3_Jayapura.xlsx tersedia di menu Template & Data Sumber dan disertakan dalam ZIP. Tiga sheet dan seluruh kolom tetap tersedia. Isi template lalu pilih Monitoring Pekerjaan > Upload data > SEMUA SHEET TERLIHAT > Periksa data > Terapkan pembaruan. Gunakan mode Ganti seluruh register untuk snapshot lengkap, terutama jika posisi baris berubah. Unggahan XLSX disaring khusus UNIT = UP3 JAYAPURA; JSON rincian unit lain ditolak. Nomor kontrak kosong/berulang tetap dipertahankan dengan ID berdasarkan sheet dan nomor baris.
 
-Format register: 23 kolom dan ID Submission Number. Format pekerjaan: 44 kolom dan ID nomor kontrak. Jangan mencampur atau menjumlahkan kedua sumber karena pekerjaan/tagihan dapat terkait. Waktu rekap belum ditentukan pada sumber; atur melalui menu waktu laporan.
+Data sumber dan galat rumus yang masih ada dipertahankan, tanpa angka perkiraan. Template menggunakan hasil terakhir tersimpan, bukan perhitungan ulang rumus browser. Data JSON dalam paket hanya memuat rincian Jayapura; nama file Semua_Sheet berarti ketiga sheet khusus Jayapura.
 
-Isi template kosong terlebih dahulu. Tab CONTOH pada template register hanya data fiktif, bukan data realisasi. Data Register Tagihan 67 XLSX adalah file pengguna terbaru. Data awal tagihan Rp17.920.241.747; 84 pekerjaan memiliki nilai kontrak Rp22.832.371.665. Nilai kosong tetap ditandai —. Tidak ada pagu dalam sumber sehingga rasio dashboard bukan penyerapan terhadap pagu.
+Kode, data awal, logo dan template tertanam dalam index.html. Tidak perlu folder JavaScript tambahan untuk GitHub Pages. Upload, edit, ekspor, update link manual, minimize, zoom dan paparan tetap tersedia. Update link membutuhkan internet dan sumber yang mengizinkan akses tanpa login/CORS. Perubahan tidak tersimpan pada server bersama; cadangkan JSON sebelum pindah browser/perangkat.
+
+Uji otomatis: pemuatan 67 tagihan dan 299 rincian; seluruh menu, zoom, template, upload/pratinjau/penerapan, edit, ekspor CSV/JSON dan link manual. Pengujian menggunakan simulasi DOM.
